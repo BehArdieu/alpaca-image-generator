@@ -1,70 +1,183 @@
-# Getting Started with Create React App
+# 🦙 Générateur d'Alpaca
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Un générateur d'avatar d'alpaca interactif créé avec React ! Personnalisez votre propre alpaca avec différentes coiffures, accessoires, expressions et arrière-plans, puis téléchargez votre création.
 
-## Available Scripts
+![Alpaca Generator](https://img.shields.io/badge/React-19.2.0-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Status](https://img.shields.io/badge/Status-Complete-success)
 
-In the project directory, you can run:
+## ✨ Fonctionnalités
 
-### `npm start`
+- 🎨 **Personnalisation complète** : Cheveux, oreilles, yeux, bouche, cou, jambes, accessoires et arrière-plan
+- 🎲 **Génération aléatoire** : Créez un alpaca unique en un clic
+- 💾 **Téléchargement d'image** : Exportez votre création en PNG
+- 📱 **Interface responsive** : Fonctionne sur desktop et mobile
+- ⚡ **Temps réel** : Voir les changements instantanément
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🚀 Démarrage rapide
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Prérequis
+- Node.js (version 14 ou plus récente)
+- npm ou yarn
 
-### `npm test`
+### Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Cloner le repository**
+```bash
+git clone https://gitlab.com/BehArdieu/alpaca-image-generator.git
+cd alpaca-image-generator
+```
 
-### `npm run build`
+2. **Installer les dépendances**
+```bash
+npm install
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+3. **Lancer l'application**
+```bash
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+4. **Ouvrir dans le navigateur**
+```
+http://localhost:3000
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Scripts disponibles
 
-### `npm run eject`
+| Commande | Description |
+|----------|-------------|
+| `npm start` | Lance l'application en mode développement |
+| `npm run build` | Crée une version de production optimisée |
+| `npm test` | Lance les tests unitaires |
+| `npm run eject` | Éjecte la configuration (irréversible) |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🏗️ Architecture du projet
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/
+│   ├── AlpacaDisplay.js      # Zone d'affichage de l'alpaca
+│   ├── CustomizationPanel.js # Panneau de personnalisation principal
+│   ├── AccessorySelector.js  # Sélecteur de parties du corps
+│   ├── StyleSelector.js      # Sélecteur de styles
+│   └── ActionButtons.js      # Boutons d'action (Random, Download)
+├── App.js                    # Composant principal
+├── App.css                   # Styles globaux
+└── index.js                  # Point d'entrée
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+public/
+└── assets/                   # Images des différentes parties
+    ├── hair/                 # Coiffures
+    ├── eyes/                 # Expressions des yeux
+    ├── mouth/                # Expressions de la bouche
+    ├── ears/                 # Positions des oreilles
+    ├── neck/                 # Positions du cou
+    ├── leg/                  # Positions des jambes
+    ├── accessories/          # Accessoires
+    └── backgrounds/          # Arrière-plans
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎯 Comment utiliser
 
-## Learn More
+1. **Sélectionnez une partie** à personnaliser (Cheveux, Yeux, etc.)
+2. **Choisissez un style** dans la section "STYLE"
+3. **Répétez** pour toutes les parties que vous voulez personnaliser
+4. **Utilisez "Aléatoire"** pour générer un alpaca unique
+5. **Cliquez "Télécharger"** pour sauvegarder votre création
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🛠️ Technologies utilisées
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- **React 19.2.0** - Framework JavaScript
+- **Canvas API** - Génération d'images composites
+- **CSS Grid & Flexbox** - Mise en page responsive
+- **ES6+** - Fonctionnalités JavaScript modernes
 
-### Code Splitting
+## 🎨 Personnalisations disponibles
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Cheveux
+- Défaut, Court, Frange, Élégant, Quiff, Boucles, Fantaisie
 
-### Analyzing the Bundle Size
+### Yeux
+- Défaut, En colère, Coquin, Panda, Intelligent, Étoile
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Bouche
+- Défaut, Étonné, Mangeant, Riant, Langue
 
-### Making a Progressive Web App
+### Accessoires
+- Aucun, Boucles d'oreilles, Fleur, Lunettes, Casque
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Arrière-plans
+- 18 couleurs différentes (Bleu, Vert, Rouge, Jaune, Gris)
 
-### Advanced Configuration
+## 🔧 Développement
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Structure des composants
 
-### Deployment
+- **AlpacaDisplay** : Gère l'affichage et la superposition des images
+- **CustomizationPanel** : Conteneur principal pour la personnalisation
+- **AccessorySelector** : Interface pour sélectionner les parties du corps
+- **StyleSelector** : Interface pour choisir les styles
+- **ActionButtons** : Boutons d'action (randomisation et téléchargement)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Gestion des états
 
-### `npm run build` fails to minify
+L'application utilise `useState` pour gérer :
+- `alpacaConfig` : Configuration actuelle de l'alpaca
+- `selectedPart` : Partie actuellement sélectionnée
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Génération d'images
+
+Le téléchargement utilise Canvas API pour :
+1. Créer un canvas de 300x400px
+2. Charger toutes les images dans l'ordre correct
+3. Dessiner chaque couche sur le canvas
+4. Exporter en PNG
+
+## 🚀 Déploiement
+
+### Build de production
+```bash
+npm run build
+```
+
+### Déploiement sur Netlify/Vercel
+1. Connectez votre repository
+2. Configurez la commande de build : `npm run build`
+3. Déployez !
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues ! N'hésitez pas à :
+1. Fork le projet
+2. Créer une branche pour votre fonctionnalité
+3. Commiter vos changements
+4. Pousser vers la branche
+5. Ouvrir une Pull Request
+
+## 📝 Améliorations futures
+
+- [ ] Sauvegarde des configurations
+- [ ] Partage des créations
+- [ ] Plus d'accessoires et de styles
+- [ ] Mode sombre
+- [ ] Animations CSS
+- [ ] Système de galerie
+
+## 📄 Licence
+
+Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
+
+## 👨‍💻 Auteur
+
+**Beh Ardieu**
+- GitLab: [@BehArdieu](https://gitlab.com/BehArdieu)
+- Projet DevProjects
+
+## 🙏 Remerciements
+
+- [DevProjects](https://devprojects.io) pour le défi
+- [Create React App](https://create-react-app.dev) pour le boilerplate
+- Tous les contributeurs open source
+
+---
+
+⭐ N'hésitez pas à donner une étoile si ce projet vous plaît !
